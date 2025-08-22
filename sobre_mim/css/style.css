@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Intercala as cores */
+.linha1, .linha3, .linha5, .linha7, .linha9 {
+    background-color: white;
+    padding: 10px;
+}
+
+.linha2, .linha4, .linha6, .linha8 {
+    background-color: #ccffcc; /* verde clarinho */
+    padding: 10px;
+}
+
+img {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.titulo {
+    text-align: center;
+    color: #2b2b2b;
+    padding: 20px;
+}

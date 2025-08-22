@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: darkturquoise;
+}
+
+.nome{
+    color:#000000;
+    background-color: #44fc87;
+    padding: 10px;
+    font-size: 50px;
+    margin-block: 30px;
+    text-align: center;
+}
+.cor1{
+    color:#ffffff;
+    background-color: #208946;
+    padding: 10px;
+    margin-block: 30px;
+    text-align: center;
+}
+.cor2{
+    color:#f4faf4;
+    background-color: #33deae;
+    padding: 10px;
+    margin-block: 30px;
+    text-align: center;
+}
+.cor3{
+    color:#f4faf4;
+    background-color: #2ee3cb;
+    padding: 10px;
+    margin-block: 30px;
+    text-align: center;
+}
